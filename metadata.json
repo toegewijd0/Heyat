@@ -1,0 +1,6 @@
+{
+  "name": "Heyat PostProd Studio",
+  "description": "Automated computational video analysis, zero-encode context clip extraction, style blueprint EDL director, and Google Colab post-production pipeline.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
